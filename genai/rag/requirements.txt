@@ -9,7 +9,9 @@ langchain-google-genai
 langchain-openai
 sentence-transformers
 langgraph
+langchain_groq
 portkey-ai
+nemoguardrails
 
 qdrant-client
 
